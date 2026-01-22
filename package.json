@@ -1,0 +1,14 @@
+{
+  "name": "vitest-mockbug",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "vitest run",
+    "test:pass": "vitest run --config vitest.config-pass.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.17"
+  }
+}
